@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Никита и Саша — С Новым годом!</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Фоновая музыка. Оставляем вне основного контента,
+         чтобы в будущем не пересоздавать плеер при смене страниц. -->
+
+    <!-- Снег -->
+    <div id="snow"></div>
+
+    <!-- Декорации -->
+    <div class="decoration tree tree-left">🎄</div>
+    <div class="decoration tree tree-right">🎄</div>
+
+    <div class="decoration gift gift-left">🎁</div>
+    <div class="decoration gift gift-right">🎁</div>
+
+    <div class="decoration bauble bauble-left">🔴</div>
+    <div class="decoration bauble bauble-right">✨</div>
+
+    <!-- Главная страница -->
+    <main class="main-page" id="homePage">
+        
+
+        <div class="top-decoration">
+            ✦ MERRY CHRISTMAS & HAPPY NEW YEAR ✦
+        </div>
+
+        <div class="main-content">
+
+            <div class="small-stars">✧ ✦ ❄ ✦ ✧</div>
+
+            <h1>
+                Никита и Саша,
+                <span>хочу поздравить вас</span>
+                <span>с Новым годом!</span>
+            </h1>
+
+            <div class="gold-divider">
+                <span></span>
+                ❄
+                <span></span>
+            </div>
+
+            <p class="music-description">
+                Но перед этим включите музыку
+                <span class="arrow">↓</span>
+                для атмосферы <span class="wink">😉</span>
+            </p>
+
+            <!-- Аудиоплеер -->
+            <div class="music-player">
+
+                <div class="music-icon">♫</div>
+
+                <div class="music-info">
+                    <span class="music-title">Christmas atmosphere</span>
+                    <span class="music-subtitle">A little holiday magic ✨</span>
+                </div>
+
+                <audio id="backgroundMusic" controls loop preload="metadata">
+    <source src="assets/music.mp3" type="audio/mpeg">
+    Ваш браузер не поддерживает аудио.
+</audio>
+            </div>
+
+            <p class="music-note">
+                ♡ Включите музыку и погрузитесь в атмосферу праздника ♡
+            </p>
+
+            <!-- Кнопка перехода -->
+            <a href="#" class="candy-button" id="nextButton">
+                <span>Вперёд!</span>
+                <span class="button-arrow">➜</span>
+            </a>
+
+            <div class="bottom-caption">
+                MADE WITH LOVE AND A LITTLE CHRISTMAS MAGIC
+            </div>
+
+        </div>
+
+        <div class="bottom-snow">
+            ❄ &nbsp; ✧ &nbsp; ❄ &nbsp; ✧ &nbsp; ❄
+        </div>
+
+    </main>
+
+<!-- =====================================
+     ВТОРАЯ СТРАНИЦА — НОВОГОДНЕЕ ПИСЬМО
+===================================== -->
+
+<section class="letter-page" id="letterPage" hidden>
+
+    <div class="letter-heading">
+        <span class="heading-sparkle">✧</span>
+        <p>У ВАС ОДНО НОВОГОДНЕЕ ПИСЬМО</p>
+        <span class="heading-sparkle">✧</span>
+    </div>
+
+    <h2 class="envelope-instruction" id="envelopeInstruction">
+        Нажмите на конвертик ♡
+    </h2>
+
+    <!-- КОНВЕРТ -->
+    <div class="envelope-wrapper" id="envelopeWrapper">
+
+        <div class="envelope">
+
+            <!-- Задняя часть конверта -->
+            <div class="envelope-back"></div>
+
+            <!-- Письмо внутри конверта -->
+            <div class="letter-paper" id="letterPaper">
+
+                <div class="letter-date">
+                    31.12.2026
+                </div>
+
+                <div class="letter-greeting">
+                    Дорогие Никита и Саша!
+                </div>
+
+                <!-- =================================
+                     ВСТАВЬ СВОЁ ПОЗДРАВЛЕНИЕ НИЖЕ
+                     ================================= -->
+
+                <div class="letter-text">
+
+                    <p>
+                        дорогие мои никита и саша,поздравляю с новым годом
+                    </p>
+
+                    <p>
+                        снега и у нас и у вас нет,поэтому считайте что праздничное настроение у нас одинаковое.
+кароче желаю вам успехов в проектах в новом году,жить без забот.
+ну и скучаю по вам,жду и надеюсь на встречи в новом году!!
+                    </p>
+
+                    <p>
+                        С любовью, Артём ♡
+                    </p>
+
+                </div>
+
+                <!-- ФОТОГРАФИЯ ПОВЕРХ ПИСЬМА -->
+                <div class="letter-photo">
+                    <img
+                        src="assets/photo.jpg"
+                        alt="Совместная фотография Никиты и Саши"
+                    >
+                    <span>♡</span>
+                </div>
+
+            </div>
+
+            <!-- Передняя часть конверта -->
+            <div class="envelope-front"></div>
+
+            <!-- Верхний клапан -->
+            <div class="envelope-flap"></div>
+
+            <!-- Маленькая печать -->
+            <div class="envelope-seal">♥</div>
+
+        </div>
+
+    </div>
+
+    <p class="envelope-hint" id="envelopeHint">
+        Внутри вас кое-что ждёт...
+    </p>
+
+    <!-- КНОПКИ ВНИЗУ -->
+    <div class="letter-navigation">
+
+        <button class="letter-nav-button back-button" id="backButton">
+            ← Назад
+        </button>
+
+        <button class="letter-nav-button forward-button" id="letterNextButton">
+            Вперёд! →
+        </button>
+
+    </div>
+
+    <div class="letter-footer">
+        MADE WITH LOVE ♡
+    </div>
+    
+
+</section>
+
+<!-- =====================================
+     ТРЕТЬЯ СТРАНИЦА — ФОТОАЛЬБОМ
+===================================== -->
+
+<section class="photos-page" id="photosPage" hidden>
+
+    <div class="photos-heading">
+        ✦ OUR LITTLE MEMORIES ✦
+    </div>
+
+    <h2 class="photos-title">
+        Немного ваших воспоминаний...
+        <span>♡</span>
+    </h2>
+
+    <p class="photos-subtitle">
+        За каждой фотографией скрывается маленькое чудо ✨
+    </p>
+
+    <!-- ФОТОГРАФИИ -->
+    <div class="polaroid-board">
+
+        <!-- ФОТО 1 -->
+        <div class="polaroid polaroid-one"
+             data-effect="snow">
+
+            <div class="photo-pin">📌</div>
+
+            <div class="photo-frame">
+                <img src="assets/photo1.jpg"
+                     alt="Фотография номер один">
+            </div>
+
+            <div class="photo-caption">
+                ЖМИ ♡
+            </div>
+
+        </div>
+
+
+        <!-- ФОТО 2 -->
+        <div class="polaroid polaroid-two"
+             data-effect="balls">
+
+            <div class="photo-pin">📌</div>
+
+            <div class="photo-frame">
+                <img src="assets/photo2.jpg"
+                     alt="Фотография номер два">
+            </div>
+
+            <div class="photo-caption">
+                ЖМИ ♡
+            </div>
+
+        </div>
+
+
+        <!-- ФОТО 3 -->
+        <div class="polaroid polaroid-three"
+             data-effect="confetti">
+
+            <div class="photo-pin">📌</div>
+
+            <div class="photo-frame">
+                <img src="assets/photo3.jpg"
+                     alt="Фотография номер три">
+            </div>
+
+            <div class="photo-caption">
+                ЖМИ ♡
+            </div>
+
+        </div>
+
+
+        <!-- ФОТО 4 -->
+        <div class="polaroid polaroid-four"
+             data-effect="fireworks">
+
+            <div class="photo-pin">📌</div>
+
+            <div class="photo-frame">
+                <img src="assets/photo4.jpg"
+                     alt="Фотография номер четыре">
+            </div>
+
+            <div class="photo-caption">
+                ЖМИ ♡
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="photos-bottom-text">
+        И пусть таких моментов будет ещё миллион ♡
+    </p>
+
+    <!-- НАВИГАЦИЯ -->
+    <div class="photos-navigation">
+
+    <button class="letter-nav-button back-button"
+            id="photosBackButton">
+        ← Назад
+    </button>
+
+</div>
+
+    <div class="letter-footer">
+        MADE WITH LOVE ♡
+    </div>
+
+</section>
+
+<!-- СЮРПРИЗЫ ОТ ФОТОГРАФИЙ -->
+<div id="photoEffects"></div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
